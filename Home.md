@@ -1,7 +1,7 @@
 # JWT Tokens
 
 ### Algorithms
-The claims must contain 'alg' which shows the algorithm that was used for encryption(JWE) or signing (JWS) in the geader. The value needs to be verified if its supported by the server. The server should have a whitelist of allowed algorithms in order to prevent vector attacks.
+The claims must contain 'alg' which shows the algorithm that was used for encryption(JWE) or signing (JWS) in the header. The server needs to be verify the value and check if its supported. The server should have a whitelist of allowed algorithms in order to prevent vector attacks.
 
  *  Recommended algoritm :  ES256 (The Elliptic Curve Digital Signature Algorithm (ECDSA) using P-256 and SHA-256)
  *  RS256 (RSASSA-PKCS1-v1_5 using SHA-256)
