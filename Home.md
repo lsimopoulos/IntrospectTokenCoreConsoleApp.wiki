@@ -1,6 +1,6 @@
 # JWT Tokens
 
-### Algorithms
+## Algorithms
 The claims must contain 'alg' which shows the algorithm that was used for encryption(JWE) or signing (JWS) in the header. The server needs to be verify the value and check if its supported. The server should have a whitelist of allowed algorithms in order to prevent vector attacks.
 
  *  Recommended algoritm :  ES256 (The Elliptic Curve Digital Signature Algorithm (ECDSA) using P-256 and SHA-256)
@@ -10,8 +10,7 @@ _The alg 'none' should be avoided at all costs_
 
 [IETF](https://tools.ietf.org/html/rfc7519#page-16)
 
-
-### Validation
+## Validation
 
    1.   Verify that the JWT contains at least one period ('.')
         character.
@@ -65,3 +64,9 @@ _The alg 'none' should be avoided at all costs_
    the application, it SHOULD reject the JWT.
 
 Source : [IETF](https://tools.ietf.org/html/rfc7519#page-14)
+
+## Various tokens approach
+
+### Split token
+
+### Phantom token 
